@@ -45,6 +45,12 @@ cd my-project
 
 工具链无需手动安装：进入仓库后 rustup 会按 `rust-toolchain.toml` 自动装好 stable 及其组件。
 
+> 可能还需要安装以下插件：
+> nextest - `cargo install cargo-nextest --locked`
+> deny - `cargo install --locked cargo-deny`
+> typos - `cargo install typos-cli`
+> pre-commit - 需管理员 `pip install pre-commit`
+
 ```bash
 cargo run
 cargo nextest run --all-features   # 或 cargo test
